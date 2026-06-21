@@ -1,0 +1,14 @@
+{% extends './index.html' %}
+{% block content %}
+<p>黒の数：{{ stone_black }}</p>
+<p>白の数：{{ stone_white }}</p>
+
+{% if stone_black > stone_white %}
+    <p>黒の勝ち</p>
+{% elif stone_black < stone_white %}
+    <p>白の勝ち</p>
+{% else %}
+    <p>引き分け</p>
+{% endif %}
+
+{% endblock %}
